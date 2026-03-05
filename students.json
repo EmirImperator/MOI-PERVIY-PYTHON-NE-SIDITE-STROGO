@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "James Bond",
+        "age": 45
+    },
+    {
+        "id": 2,
+        "name": "Lebron James",
+        "age": 39
+    },
+    {
+        "id": 3,
+        "name": "Skibidi",
+        "age": 5
+    },
+    {
+        "id": 4,
+        "name": "Terminator",
+        "age": 40
+    },
+    {
+        "id": 5,
+        "name": "Rambo",
+        "age": 35
+    }
+]
